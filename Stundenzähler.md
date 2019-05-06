@@ -1,5 +1,9 @@
 #### Orga:
 - 2
 
-#### User Story: PPP Browser
-- 13
+Planning Game:
+- 6
+
+#### User Stories: 
+- PPP Browser: 14 (20)
+- Pragma "do not PPP": 13 (6)
