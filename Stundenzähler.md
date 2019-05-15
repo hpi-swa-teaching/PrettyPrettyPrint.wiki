@@ -8,5 +8,6 @@ Planning Game:
 - PPP Browser: 18 (20), nach Erweiterung: 0.5 PS
 - Pragma "do not PPP": 15 (6)
 - Multiple Pragmas: 40 Paarminuten
-- Help Browser: Bisher 1 Paarstunde
+- Help Browser: Bisher 2 Paarstunden
+- Newline nach Methodennamen: 1,8 Paarstunden (inkl. Refactoring)
 
