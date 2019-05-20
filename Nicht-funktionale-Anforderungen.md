@@ -1,0 +1,3 @@
+- Alles, was auf dem dev-Branch liegt, funktioniert.
+- Der User soll nicht merkbar lange auf Reaktion des Systems warten müssen.
+  - Nicht gut: Der User klickt einen Knopf und das System friert für drei Sekunden ein, während derer er nicht weiß, was los ist.
