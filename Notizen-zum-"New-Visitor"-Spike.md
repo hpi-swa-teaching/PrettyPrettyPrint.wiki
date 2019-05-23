@@ -1,0 +1,1 @@
+- Man kann zwischen temporären Variablen umbrechen und der Code bleibt valide.
