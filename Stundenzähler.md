@@ -11,4 +11,5 @@ Planning Game:
 - Help Browser: Bisher 2 Paarstunden
 - Newline nach Methodennamen: 1,8 Paarstunden (inkl. Refactoring)
 - Newline vor Return-Statement: 1,3 Paarstunden
+- Architeklutrsdiskussion + GUI Fix : 2:15h
 
