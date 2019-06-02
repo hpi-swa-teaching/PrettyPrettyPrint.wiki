@@ -5,7 +5,7 @@
 - Zeichenlänge (ohne Punkte) (Präprozessor)
 - Flag für: Werde ich umgebrochen? (oder eines meiner Kinder) (Präprozessor)
 - Anzahl der Argumente einer Message (in MessageNode)
-- aktuelle Einrückung (ebim Printen)
+- aktuelle Einrückung (beim Printen)
 
 
 ### Findings:
