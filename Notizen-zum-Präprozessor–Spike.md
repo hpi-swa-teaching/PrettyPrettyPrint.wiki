@@ -1,5 +1,5 @@
 ### Gedanken aus dem Spike-Meeting am 29. Mai:
-1. Wir brauchen Folgendes:
+##### Wir brauchen Folgendes:
 - Anzahl der Kinder/Statements (aus Node selbst)
 - Verschachtelungstiefe (Präprozessor)
 - Zeichenlänge (ohne Punkte) (Präprozessor)
