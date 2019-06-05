@@ -29,7 +29,7 @@
   - 1 pro Zeile
   - maxLineLength egal
 - Statements:
-  - Falls mindestens 2 Statements: **UoE**
+  - Falls mehr als 2 Statements: **UoE**
 
 ----------
 
