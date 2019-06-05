@@ -1,3 +1,9 @@
+### Anmerkungen aus dem Tom-Treffen:
+
+- Falls Umbruch innerhalb von Sachen (Bindings, Temps, Arrays...): Lieber mit Einrückung?
+
+--------
+
 ### Legende:
 
 - Umbruch *ohne* Einrückung: **UoE**
@@ -29,7 +35,7 @@
   - 1 pro Zeile
   - maxLineLength egal
 - Statements:
-  - Falls mehr als 2 Statements: **UoE**
+  - Falls mehr als ein Statement: **UoE**
 
 ----------
 
