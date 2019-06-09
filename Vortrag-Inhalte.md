@@ -1,6 +1,3 @@
-# Themenvorgaben:
----
-
 ## Anforderungen an das Softwaresystem
 
  Hierbei sollen die User Stories überblicksartig vorgestellt werden. Dabei
