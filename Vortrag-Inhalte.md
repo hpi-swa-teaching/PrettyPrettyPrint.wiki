@@ -113,10 +113,11 @@
 #### Wo gab es Probleme bei der Umsetzung und was habt ihr dabei gelernt? 
 Dabei sollt ihr auf zwei Praktiken oder wichtige Thematiken des Entwicklungsprozesses eingehen.
 
-##### Timeslots für Teamtreffen waren schwer zu finden.
+##### Thematik: Anwesenheit der Entwickler/innen – Timeslots für Teamtreffen waren schwer zu finden.
 - Value "Communication"
 - Principle "Reflection"
 - Practice "Pair Programming"
+- Practice "Sustainable Development"
 
 ##### On-site Customer war praktisch nicht wirklich möglich.
 - Tom ist Hauptkunde, aber eben nicht *nur* unser Tutor...
@@ -124,17 +125,22 @@ Dabei sollt ihr auf zwei Praktiken oder wichtige Thematiken des Entwicklungsproz
 
 ##### Wir haben uns in Edge Cases verlaufen.
 - Value "Simplicity"
-  -  Quick-and-Dirty per if-Abfrage lösen vs. zukünftige Probleme schnell und elegant lösen
+  -  Quick-and-Dirty per if-Abfrage lösen > vs. < zukünftige Probleme schnell und elegant lösen
 
 ##### Learnings:
 - XP ist eine gute Idee; man sollte sich aber nicht dogmatisch daran festklammern:
   - Vorausschauendes Entwickeln ist manchmal doch ziemlich praktisch.
+  - **Planning Game**:
+    - Weil wir keinen On-site Customer hatten, haben wir uns die User Stories selbst ausgedacht und mit dem Kunden nur noch angepasst, falls nötig.
+    - Wir haben uns anfangs stark verschätzt, sind aber mit der Zeit präzise geworden.
+    - Für die Schätzung: Finger statt Zahlenkarten/Papier.
+    - Für das Kundentreffen haben wir zusätzlich Karteikarten angefertigt, die auch gut angekommen sind.
   - **Pair Programming** ist gut, aber manchmal unnötig oder aus zeitlichen Gründen nicht möglich.
   - **On-site Customer** kann man nur umsetzen, wenn der Kunde nichts Besseres zu tun hat...
 
-
-
-
+##### Vorschlag für die beiden Schwerpunktthemen:
+- Planning Game (Pflicht)
+- Anwesenheit der Entwickler/innen
 
 ---
 
