@@ -1,5 +1,5 @@
 # Themenvorgaben:
-===
+---
 
 ### Anforderungen an das Softwaresystem
 
@@ -35,10 +35,16 @@
 - Wie ist eure Architektur aufgebaut?
   - Grobe Package- und Klassenstruktur
   - Grundlegende Funktionsweise:
-    - AST mit Parser (PPPParser) erstellen.
+    - AST mit Parser (*PPPParser*) erstellen.
     - Mit Präprozessor zusätzliche Informationen sammeln.
-    - Den AST mit Visitor (PPPPrinter) rekursiv abarbeiten.
+    - Den AST mit Visitor (*PPPPrinter*) rekursiv abarbeiten.
+    *- Falls wir noch ein Strategy-Pattern verwenden, sollten wir das hier auch erwähnen.*
 
+- Wie habt ihr dort Anforderungen integriert?
+  - **Pragmas:**
+    - Neue Klasse *PPPPragmaHandler*.
+    - Parser angepasst (*parsePragmaTokenStream:*).
+    - Alle Nodes haben neue Methoden *isPragma* und *getAllPragmas* bekommen.
 
 ---
 
