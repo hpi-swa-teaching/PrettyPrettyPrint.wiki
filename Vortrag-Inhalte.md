@@ -9,6 +9,14 @@
  möchten wir auch nicht-funktionale Anforderungen präsentiert bekommen wie sie
  in der Vorlesung eingeführt wurden.
 
+#### Notizen:
+- **User Story:** Wir können eigentlich nur Pragmas oder GUI nehmen...
+- **Nicht-funktionale Anforderungen:**
+  - Alles, was auf dem dev-Branch liegt, funktioniert.
+  - Der User soll nicht merkbar lange auf Reaktion des Systems warten müssen. 
+    - Z.B. *vor* zeitintensiven Operationen ein Waiting-Icon einblenden.
+  - Der PPP soll einfach zu installieren / integrieren sein.
+
 ### Architektur und Funktionsweise des Gesamtsystems
 
  Dieser Teil ist ähnlich zu SWA, sollte aber im geringeren Umfang vorgestellt
