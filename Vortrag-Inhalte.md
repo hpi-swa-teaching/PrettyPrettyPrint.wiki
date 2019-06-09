@@ -1,4 +1,5 @@
 # Themenvorgaben:
+===
 
 ### Anforderungen an das Softwaresystem
 
@@ -17,6 +18,8 @@
     - Z.B. *vor* zeitintensiven Operationen ein Waiting-Icon einblenden.
   - Der PPP soll einfach zu installieren / integrieren sein.
 
+---
+
 ### Architektur und Funktionsweise des Gesamtsystems
 
  Dieser Teil ist ähnlich zu SWA, sollte aber im geringeren Umfang vorgestellt
@@ -27,6 +30,17 @@
  Falls ihr bestehende Systeme verwendet, wie sind diese in eurer Architektur
  eingebunden? Mit Hilfe einer exemplarischen User Story lassen sich die Punkte
  gut erklären, da so die Motivation für die Designs klar wird.
+
+#### Notizen:
+- Wie ist eure Architektur aufgebaut?
+  - Grobe Package- und Klassenstruktur
+  - Grundlegende Funktionsweise:
+    - AST mit Parser (PPPParser) erstellen.
+    - Mit Präprozessor zusätzliche Informationen sammeln.
+    - Den AST mit Visitor (PPPPrinter) rekursiv abarbeiten.
+
+
+---
 
 ### Zugrunde gelegter Entwicklungsprozess sowie vorgenommene Anpassungen
 
@@ -39,6 +53,8 @@
  wenn alle als zweites Pair Programming oder Reverse Engineering wählen, die
  Vorträge doch etwas eintönig werden könnten.
 
+---
+
 ### Konsequenzen der vorgenommenen Anpassungen (im System und im Prozess)
 
  Mussten größere Refactorings/Reengineerings durchgeführt werden? Wie viel
@@ -48,6 +64,8 @@
  vorhandenen Altsystemen/Bibliotheken/Frameworks? Wie habt ihr Probleme gelöst
  (Werkzeuge, Vorgehensweisen, etc.)?
 
+---
+
 ### Metriken und Projektverlauf
 
  Gebt uns einen Überblick über den Stand des Projekts anhand von relevanten
@@ -56,5 +74,7 @@
  Skizziert uns den zeitlichen Verlauf des Projektes mit Hilfe eines
  Zeitstrahls. Wann wurden welche User Stories umgesetzt? Was wird als nächstes
  entwickelt? Wie integrierte sich das Projekt ins Studium?
+
+---
 
 ### Zusammenfassende Bewertung des Projekts
