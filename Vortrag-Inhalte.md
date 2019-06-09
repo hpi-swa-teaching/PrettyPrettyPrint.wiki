@@ -20,7 +20,7 @@
  eingebunden? Mit Hilfe einer exemplarischen User Story lassen sich die Punkte
  gut erklären, da so die Motivation für die Designs klar wird.
 
-### zugrunde gelegter Entwicklungsprozess sowie vorgenommene Anpassungen
+### Zugrunde gelegter Entwicklungsprozess sowie vorgenommene Anpassungen
 
  Welchen Prozess habt ihr genutzt und wie wurde er angepasst? Wie gut war er
  mit den vorhandenen Systemen, Kunden und ggf. Originalentwicklern vereinbar?
