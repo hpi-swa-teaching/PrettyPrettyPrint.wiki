@@ -1,0 +1,52 @@
+# Themenvorgaben:
+
+### Anforderungen an das Softwaresystem
+
+ Hierbei sollen die User Stories überblicksartig vorgestellt werden. Dabei
+ sollte eine User Story exemplarisch für ein Requirements Tracing genutzt
+ werden, d.h. wie wurde diese Anforderung im System (siehe Architektur und
+ Funktionsweise) umgesetzt. Neben User Stories (als funktionale Anforderungen)
+ möchten wir auch nicht-funktionale Anforderungen präsentiert bekommen wie sie
+ in der Vorlesung eingeführt wurden.
+
+### Architektur und Funktionsweise des Gesamtsystems
+
+ Dieser Teil ist ähnlich zu SWA, sollte aber im geringeren Umfang vorgestellt
+ werden. Wie ist eure Architektur aufgebaut? Wie habt ihr dort Anforderungen
+ integriert? Wie verhält sich euer System bei der Umsetzung einer Anforderung?
+ Zeigt dazu mindestens einen dynamischen Ablauf entweder in Form von Code
+ oder eines entsprechenden Diagramms.
+ Falls ihr bestehende Systeme verwendet, wie sind diese in eurer Architektur
+ eingebunden? Mit Hilfe einer exemplarischen User Story lassen sich die Punkte
+ gut erklären, da so die Motivation für die Designs klar wird.
+
+### zugrunde gelegter Entwicklungsprozess sowie vorgenommene Anpassungen
+
+ Welchen Prozess habt ihr genutzt und wie wurde er angepasst? Wie gut war er
+ mit den vorhandenen Systemen, Kunden und ggf. Originalentwicklern vereinbar?
+ Wo gab es Probleme bei der Umsetzung und was habt ihr dabei gelernt?
+   Dabei sollt ihr auf _zwei Praktiken oder wichtige Thematiken_ des
+ Entwicklungsprozesses eingehen. Eine dieser Themen haben wir euch schon
+ zugeordnet, eine zweite könnt ihr frei wählen. Wir geben zu bedenken, dass,
+ wenn alle als zweites Pair Programming oder Reverse Engineering wählen, die
+ Vorträge doch etwas eintönig werden könnten.
+
+### Konsequenzen der vorgenommenen Anpassungen (im System und im Prozess)
+
+ Mussten größere Refactorings/Reengineerings durchgeführt werden? Wie viel
+ Zeit habt ihr fürs Verstehen, Implementieren, Diskutieren etc. benötigt? Wie
+ habt ihr Erfahrung und Wissen ausgetauscht? Wie leicht oder schwer war es mit
+ dem bestehenden System zu arbeiten? Was waren die größten Probleme mit
+ vorhandenen Altsystemen/Bibliotheken/Frameworks? Wie habt ihr Probleme gelöst
+ (Werkzeuge, Vorgehensweisen, etc.)?
+
+### Metriken und Projektverlauf
+
+ Gebt uns einen Überblick über den Stand des Projekts anhand von relevanten
+ Prozess- und Softwaremetriken, mindestens aber die Anzahl der Tests, die
+ zugehörige Testabdeckung, und die investierte Zeit.
+ Skizziert uns den zeitlichen Verlauf des Projektes mit Hilfe eines
+ Zeitstrahls. Wann wurden welche User Stories umgesetzt? Was wird als nächstes
+ entwickelt? Wie integrierte sich das Projekt ins Studium?
+
+### Zusammenfassende Bewertung des Projekts
