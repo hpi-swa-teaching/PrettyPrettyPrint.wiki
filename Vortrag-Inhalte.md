@@ -1,7 +1,7 @@
 # Themenvorgaben:
 ---
 
-### Anforderungen an das Softwaresystem
+## Anforderungen an das Softwaresystem
 
  Hierbei sollen die User Stories überblicksartig vorgestellt werden. Dabei
  sollte eine User Story exemplarisch für ein Requirements Tracing genutzt
@@ -10,8 +10,8 @@
  möchten wir auch nicht-funktionale Anforderungen präsentiert bekommen wie sie
  in der Vorlesung eingeführt wurden.
 
-#### Notizen:
-- **User Story:** Wir können eigentlich nur Pragmas oder GUI nehmen...
+### Notizen:
+- **User Story für R.T.:** Wir können eigentlich nur Pragmas oder GUI nehmen...
 - **Nicht-funktionale Anforderungen:**
   - Alles, was auf dem dev-Branch liegt, funktioniert.
   - Der User soll nicht merkbar lange auf Reaktion des Systems warten müssen. 
@@ -20,7 +20,7 @@
 
 ---
 
-### Architektur und Funktionsweise des Gesamtsystems
+## Architektur und Funktionsweise des Gesamtsystems
 
  Dieser Teil ist ähnlich zu SWA, sollte aber im geringeren Umfang vorgestellt
  werden. Wie ist eure Architektur aufgebaut? Wie habt ihr dort Anforderungen
@@ -31,20 +31,27 @@
  eingebunden? Mit Hilfe einer exemplarischen User Story lassen sich die Punkte
  gut erklären, da so die Motivation für die Designs klar wird.
 
-#### Notizen:
-- Wie ist eure Architektur aufgebaut?
-  - Grobe Package- und Klassenstruktur
-  - Grundlegende Funktionsweise:
-    - AST mit Parser (*PPPParser*) erstellen.
-    - Mit Präprozessor zusätzliche Informationen sammeln.
-    - Den AST mit Visitor (*PPPPrinter*) rekursiv abarbeiten.
-    *- Falls wir noch ein Strategy-Pattern verwenden, sollten wir das hier auch erwähnen.*
+### Notizen:
+#### Wie ist eure Architektur aufgebaut?
+- Grobe Package- und Klassenstruktur
+- Grundlegende Funktionsweise:
+  - AST mit Parser (*PPPParser*) erstellen.
+  - Mit Präprozessor zusätzliche Informationen sammeln.
+  - Den AST mit Visitor (*PPPPrinter*) rekursiv abarbeiten.
+  *- Falls wir noch ein Strategy-Pattern verwenden, sollten wir das hier auch erwähnen.*
 
-- Wie habt ihr dort Anforderungen integriert?
-  - **Pragmas:**
-    - Neue Klasse *PPPPragmaHandler*.
-    - Parser angepasst (*parsePragmaTokenStream:*).
-    - Alle Nodes haben neue Methoden *isPragma* und *getAllPragmas* bekommen.
+#### Wie habt ihr dort Anforderungen integriert?
+- **Pragmas:**
+  - Neue Klasse *PPPPragmaHandler*.
+  - Parser angepasst (*parsePragmaTokenStream:*).
+  - Alle Nodes haben neue Methoden *isPragma* und *getAllPragmas* bekommen.
+- **GUI:**
+  - Neues Package (*PrettyPrettyPrint-UI*).
+  - ToolBuilder verwendet.
+  - Automatische Integration in den Apps-Browser beim Laden des Codes (*registerToMenu*).
+- **Help:**
+  - Neues Package (*PrettyPrettyPrint-Help*).
+  - Durch die Benennung des Packages und der Methoden werden die Help Topics automatisch in den Sqeak-Help-Browser integriert.
 
 ---
 
