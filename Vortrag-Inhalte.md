@@ -234,10 +234,22 @@ Dabei sollt ihr auf zwei Praktiken oder wichtige Thematiken des Entwicklungsproz
 
 
 #### Wie integrierte sich das Projekt ins Studium?
-
-
+- 💩
+- Wie gesagt: Treff-Zeitpunkte zu finden war sehr schwierig.
+  - Alle belegen unterschiedliche Dinge...
+  - *Kontrovers:* Da man im Alltag selten lange am Stück Zeit hat, muss man sich relativ oft einarbeiten, was Zeit kostet.
+- Bei Prüfungen konnten wir dem Kunden einfach weniger Storypoints anbieten.
 
 
 ---
 
 ## Zusammenfassende Bewertung des Projekts
+- Motivation: Es war cool, etwas Sinnvolles zu tun.
+  - Unser Tutor hat nämlich reales Interesse an einem guten PrettyPrinter.
+- Die Teamarbeit hat gut funktioniert.
+  - Respect, Communication...
+- Eine gesunde Mischung aus vorgeschlagenen Entwicklungstechnikten und Pragmatik anwenden lernen.
+
+
+
+
