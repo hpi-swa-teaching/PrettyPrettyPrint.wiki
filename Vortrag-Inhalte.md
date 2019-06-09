@@ -52,6 +52,11 @@
 - **Help:**
   - Neues Package (*PrettyPrettyPrint-Help*).
   - Durch die Benennung des Packages und der Methoden werden die Help Topics automatisch in den Sqeak-Help-Browser integriert.
+- **Edge-Case-Behandlung und maxLineLength:**
+  - Größeres Refactoring:
+    - Wir haben uns in Edge Cases und if-Abfragen verloren; deshalb lag ein Refactoring nahe.
+    - Neue Klasse *PPPPreprocessor*.
+    - Grundsätzliche Klärung der Umbruchregeln.
 
 ---
 
