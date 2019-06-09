@@ -48,7 +48,7 @@
 - **GUI:**
   - Neues Package (*PrettyPrettyPrint-UI*).
   - ToolBuilder verwendet.
-  - Automatische Integration in den Apps-Browser beim Laden des Codes (*registerToMenu*).
+  - Automatische Integration in den Apps-Browser beim Laden des Codes.(*registerToMenu*).
 - **Help:**
   - Neues Package (*PrettyPrettyPrint-Help*).
   - Durch die Benennung des Packages und der Methoden werden die Help Topics automatisch in den Sqeak-Help-Browser integriert.
@@ -57,6 +57,24 @@
     - Wir haben uns in Edge Cases und if-Abfragen verloren; deshalb lag ein Refactoring nahe.
     - Neue Klasse *PPPPreprocessor*.
     - Grundsätzliche Klärung der Umbruchregeln.
+
+#### Wie verhält sich euer System bei der Umsetzung einer Anforderung?
+- WTF?
+
+#### Falls ihr bestehende Systeme verwendet, wie sind diese in eurer Architektur eingebunden?
+- **Legacy:**
+  - Zum PrettyPrettyPrinter existierte schon ein solides Grundgerüst.
+- **Squeak Help:**
+  - Neues Package (*PrettyPrettyPrint-Help*).
+  - Durch die Benennung des Packages und der Methoden werden die Help Topics automatisch in den Sqeak-Help-Browser integriert.
+- **PrettyPrint:**
+  - Squeak unterstützt PrettyPrinting.
+  - Um unseren Printer nutzen zu können, muss als Standard-PrettyPrinter-Klasse  unser *PPPPrinter* eingestellt werden (indem man – derzeitiger Stand – eine Methode manuell umschreibt).
+- **Apps:**
+  - Automatische Integration in den Apps-Browser beim Laden des Codes.
+- **ToolBuilder:**
+  - Für die GUI.
+  - Obwohl wir einiges umschreiben mussten (Multi-Selection... 😤😡)
 
 ---
 
