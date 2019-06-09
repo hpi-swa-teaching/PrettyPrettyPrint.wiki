@@ -90,15 +90,50 @@
  Vorträge doch etwas eintönig werden könnten.
 
 ### Notizen:
-##### Welchen Prozess habt ihr genutzt und wie wurde er angepasst?
+#### Welchen Prozess habt ihr genutzt und wie wurde er angepasst?
 - Grundlegend an XP orientiert.
 - Schwerpunkte:
   - Planning Game
+    - Karteikarten und ZenHub
+    - Schätzung per Hand (ohne Karten)
   - Pair Programming
   - Small Releases
   - Collective Code Ownership
     - Trotzdem hat nicht jede/r allen Code verstanden bzw. je gesehen.
     - Aber es war üblich und akzeptiert, kleine Schönheitsfehler fremden Codes direkt zu beheben.
+  - Sustainable Development
+- Wir haben aber nicht ganz XP gemacht, sondern uns auch einmal länger hingesetzt und Architektur-Überlegungen angestellt.
+  - Spike (Value "Courage")
+- User Stories wurden ggf. noch erweitert...
+
+#### Wie gut war der Prozess mit den vorhandenen Systemen, Kunden und ggf. Originalentwicklern vereinbar?
+- Multi-Selection des ToolBuilders hat Probleme gemacht.
+- Keine größeren Probleme mit den Menschen.
+
+#### Wo gab es Probleme bei der Umsetzung und was habt ihr dabei gelernt? 
+Dabei sollt ihr auf zwei Praktiken oder wichtige Thematiken des Entwicklungsprozesses eingehen.
+
+##### Timeslots für Teamtreffen waren schwer zu finden.
+- Value "Communication"
+- Principle "Reflection"
+- Practice "Pair Programming"
+
+##### On-site Customer war praktisch nicht wirklich möglich.
+- Tom ist Hauptkunde, aber eben nicht *nur* unser Tutor...
+- Abhilfe durch Telegram-Gruppe.
+
+##### Wir haben uns in Edge Cases verlaufen.
+- Value "Simplicity"
+  -  Quick-and-Dirty per if-Abfrage lösen vs. zukünftige Probleme schnell und elegant lösen
+
+##### Learnings:
+- XP ist eine gute Idee; man sollte sich aber nicht dogmatisch daran festklammern:
+  - Vorausschauendes Entwickeln ist manchmal doch ziemlich praktisch.
+  - **Pair Programming** ist gut, aber manchmal unnötig oder aus zeitlichen Gründen nicht möglich.
+  - **On-site Customer** kann man nur umsetzen, wenn der Kunde nichts Besseres zu tun hat...
+
+
+
 
 
 ---
