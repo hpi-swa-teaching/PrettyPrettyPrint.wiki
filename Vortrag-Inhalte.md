@@ -155,21 +155,46 @@ Dabei sollt ihr auf zwei Praktiken oder wichtige Thematiken des Entwicklungsproz
 
 ### Notizen:
 #### Mussten größere Refactorings/Reengineerings durchgeführt werden?
-- 
+- Grundlegende Infragestellung der Architektur
+- Ergebnis:
+  - Der vorhandene *PPPPrinter*-Visitor ist gut.
+  - Aber ein weiterer Visitor (*PPPPreprocessor*) soll hinzugefügt werden.
+    - Ermittelt Zeichenlänge, Verschachtelungstiefe und "Will ich umbrechen?"-Boolean
+    - Warum nicht im Parser? Weil er mit Tokens hantiert, wir aber konkrete Zeichenlängen brauchen und auf Kindknoten zugreifen wollen, die der Parser erst erstellen muss.
+    - Implementiert im Rahmen eines Spikes auf separatem Branch.
 
 
 #### Wie viel Zeit habt ihr fürs Verstehen, Implementieren, Diskutieren etc. benötigt?
-
+- **Verstehen:**
+  - Legacy: nebenbei
+  - Multi-Selection-Lists (ToolBuilder): zu lange
+  - Code anderer Teammitglieder: ging schnell, da wir die Teamzusammensetzung sinnvoll rotiert haben
+- **Implementieren:**
+  - Größter Anteil am Projekt
+  - Ungefähr 50 Paarstunden
+- **Diskutieren:** 
+  - Reine Diskussion für das Refactoring: 3h + Tutorentreffen
 
 
 #### Wie habt ihr Erfahrung und Wissen ausgetauscht?
-
+- Beim Programmieren:
+  - Pair-Programming-Teams haben regelmäßig rotiert.
+- GitHub-Wiki
+- ZenHub zur Dokumentation des Status Quo
+- Telegram
 
 
 #### Wie leicht oder schwer war es mit dem bestehenden System zu arbeiten? Was waren die größten Probleme mit vorhandenen Altsystemen/Bibliotheken/Frameworks? Wie habt ihr Probleme gelöst (Werkzeuge, Vorgehensweisen, etc.)?
 
+##### Multi-Selection-Lists (ToolBuilder):
+- Iterative Fehlersuche
+- *Sehr* viel Debugging, Inspect/Explore...
+  - Der Debugger ist unser bester Freund <3
+- Am Ende haben wir Funktionalität ergänzt/modifiziert, indem wir Methoden hinzugefügt haben.
 
-
+##### PrettyPrint-Interface
+- War am Anfang etwas verwirrend und redundant.
+- Lösung: Refactoring.
 
 ---
 
@@ -184,17 +209,33 @@ Dabei sollt ihr auf zwei Praktiken oder wichtige Thematiken des Entwicklungsproz
 
 ### Notizen:
 #### Stand des Projekts anhand von relevanten Prozess- und Softwaremetriken
-- Anzahl der Tests: 
-  - Zugehörige Testabdeckung:
+- Anzahl der Tests: xxx
+  - Zugehörige Testabdeckung: ???
 - Investierte Zeit:
+  - **Coding:** 50 Paarstunden
+  - **Orga:** 10 Paarstunden
+  - **Vortrag:** 15 Paarstunden
 
 #### Zeitlicher Verlauf des Projektes (Zeitstrahl):
 - Wann wurden welche User Stories umgesetzt? 
+  - *An GitHub-Issues antlanghangeln...*
 - Was wird als nächstes entwickelt? 
-
+  - Das kommt darauf an, was unser Kunde möchte.
+  - **Optionen:**
+    - PPP on Save
+    - Weitere Konfigurationsmöglichkeiten
+    - Config-File (die man im Git teilen kann)
+    - Git-Integration (PPP on Commit)
+    - Mehr Pragmas
+    - GUI verbessern
+      - Waiting-Icon (Responsiveness)
+      - Einfrieren während des PPPens
+    - Besseres Error-Handling (mit User-Interaktion)
 
 
 #### Wie integrierte sich das Projekt ins Studium?
+
+
 
 
 ---
