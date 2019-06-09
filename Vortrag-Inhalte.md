@@ -78,7 +78,7 @@
 
 ---
 
-### Zugrunde gelegter Entwicklungsprozess sowie vorgenommene Anpassungen
+## Zugrunde gelegter Entwicklungsprozess sowie vorgenommene Anpassungen
 
  Welchen Prozess habt ihr genutzt und wie wurde er angepasst? Wie gut war er
  mit den vorhandenen Systemen, Kunden und ggf. Originalentwicklern vereinbar?
@@ -89,9 +89,21 @@
  wenn alle als zweites Pair Programming oder Reverse Engineering wählen, die
  Vorträge doch etwas eintönig werden könnten.
 
+### Notizen:
+##### Welchen Prozess habt ihr genutzt und wie wurde er angepasst?
+- Grundlegend an XP orientiert.
+- Schwerpunkte:
+  - Planning Game
+  - Pair Programming
+  - Small Releases
+  - Collective Code Ownership
+    - Trotzdem hat nicht jede/r allen Code verstanden bzw. je gesehen.
+    - Aber es war üblich und akzeptiert, kleine Schönheitsfehler fremden Codes direkt zu beheben.
+
+
 ---
 
-### Konsequenzen der vorgenommenen Anpassungen (im System und im Prozess)
+## Konsequenzen der vorgenommenen Anpassungen (im System und im Prozess)
 
  Mussten größere Refactorings/Reengineerings durchgeführt werden? Wie viel
  Zeit habt ihr fürs Verstehen, Implementieren, Diskutieren etc. benötigt? Wie
@@ -102,7 +114,7 @@
 
 ---
 
-### Metriken und Projektverlauf
+## Metriken und Projektverlauf
 
  Gebt uns einen Überblick über den Stand des Projekts anhand von relevanten
  Prozess- und Softwaremetriken, mindestens aber die Anzahl der Tests, die
@@ -113,4 +125,4 @@
 
 ---
 
-### Zusammenfassende Bewertung des Projekts
+## Zusammenfassende Bewertung des Projekts
