@@ -1,6 +1,6 @@
-#### Termine:
-**Konsultation:** 17.06.19, 10:30
-**Vortrag:** 27.06.19, 10:00
+### Termine:
+- **Konsultation:** 17.06.19, 10:30
+-**Vortrag:** 27.06.19, 10:00
 
 #### Aufgabenteilung:
 - Jana & Kira: Folien und vortragen
