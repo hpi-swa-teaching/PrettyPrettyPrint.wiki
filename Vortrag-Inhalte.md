@@ -153,6 +153,24 @@ Dabei sollt ihr auf zwei Praktiken oder wichtige Thematiken des Entwicklungsproz
  vorhandenen Altsystemen/Bibliotheken/Frameworks? Wie habt ihr Probleme gelöst
  (Werkzeuge, Vorgehensweisen, etc.)?
 
+### Notizen:
+#### Mussten größere Refactorings/Reengineerings durchgeführt werden?
+- 
+
+
+#### Wie viel Zeit habt ihr fürs Verstehen, Implementieren, Diskutieren etc. benötigt?
+
+
+
+#### Wie habt ihr Erfahrung und Wissen ausgetauscht?
+
+
+
+#### Wie leicht oder schwer war es mit dem bestehenden System zu arbeiten? Was waren die größten Probleme mit vorhandenen Altsystemen/Bibliotheken/Frameworks? Wie habt ihr Probleme gelöst (Werkzeuge, Vorgehensweisen, etc.)?
+
+
+
+
 ---
 
 ## Metriken und Projektverlauf
@@ -163,6 +181,21 @@ Dabei sollt ihr auf zwei Praktiken oder wichtige Thematiken des Entwicklungsproz
  Skizziert uns den zeitlichen Verlauf des Projektes mit Hilfe eines
  Zeitstrahls. Wann wurden welche User Stories umgesetzt? Was wird als nächstes
  entwickelt? Wie integrierte sich das Projekt ins Studium?
+
+### Notizen:
+#### Stand des Projekts anhand von relevanten Prozess- und Softwaremetriken
+- Anzahl der Tests: 
+  - Zugehörige Testabdeckung:
+- Investierte Zeit:
+
+#### Zeitlicher Verlauf des Projektes (Zeitstrahl):
+- Wann wurden welche User Stories umgesetzt? 
+- Was wird als nächstes entwickelt? 
+
+
+
+#### Wie integrierte sich das Projekt ins Studium?
+
 
 ---
 
